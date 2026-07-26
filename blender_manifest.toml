@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "python_package_installer"
+version = "1.0.0"
+name = "Python Package Installer"
+tagline = "在 Blender 内部安装 Python 库，支持国内镜像源"
+maintainer = "Custom"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+network = "需要从 PyPI 或国内镜像源下载 Python 包"
+files = "需要调用 pip 和 subprocess 来安装 Python 包"
